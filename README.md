@@ -1,6 +1,6 @@
-# Szia, Pocker Bálint vagyok 👋
+# Szia, Bálint vagyok 👋
 
-Napközben CNC-gépek mellett dolgozom beállítóként, szabadidőmben pedig olyan programokat írok, amelyekre nekem és a környezetemnek szüksége van.
+Szabadidőmben pedig olyan programokat írok, amelyekre nekem és a környezetemnek szüksége van.
 Ha valami nem úgy működik, ahogy szeretném, inkább megírom magamnak. Így született a legtöbb projekt ezen a profilon.
 
 🐧 **Arch Linux + GNOME** a fő rendszerem, de a programjaim nagy része Androidon és Windowson is fut.
